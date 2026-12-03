@@ -1,21 +1,21 @@
 {
-  "built_at": "2026-11-07T20:46:29.090596+00:00",
+  "built_at": "2026-12-03T06:50:42.025147+00:00",
   "event_month_start": "2025-11-01",
-  "event_month_end": "2026-10-01",
+  "event_month_end": "2026-11-01",
   "source_month_start": "2025-11",
-  "source_month_end": "2026-10",
+  "source_month_end": "2026-11",
   "row_counts": {
-    "agg_state_month_type": 1128,
-    "agg_station_month_type": 102899,
-    "agg_hamburg_weekly": 17602,
-    "agg_state_hour_weekday": 150121,
-    "agg_month_coverage": 12,
-    "agg_delay_sources": 120,
-    "agg_station_delay_gain": 98493,
-    "agg_delay_along_route": 660
+    "agg_state_month_type": 1223,
+    "agg_station_month_type": 111385,
+    "agg_hamburg_weekly": 19391,
+    "agg_state_hour_weekday": 162665,
+    "agg_month_coverage": 13,
+    "agg_delay_sources": 130,
+    "agg_station_delay_gain": 106547,
+    "agg_delay_along_route": 715
   },
   "dbt": {
-    "run_at": "2026-11-07T20:46:24.651100Z",
+    "run_at": "2026-12-03T06:50:38.203266Z",
     "tests_passed": 48,
     "tests_failed": 0,
     "tests_warned": 0,
